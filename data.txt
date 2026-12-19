@@ -1,0 +1,119 @@
+2015
+9881|75899|Ferrari LaFerrari
+6880|75908|Ferrari 458 Italia GT2
+7474|75909|McLaren P1
+9256|75910|Porsche 918 Spyder
+|75911|Пункт техобслуживания McLaren Mercedes
+|75912|Финишная линия гонки Porsche 911 GT
+|75913|Ferrari F14 и грузовик Scuderia Ferrari
+2016
+|75870|Chevrolet Corvette Z06
+|75871|Ford Mustang GT
+5459|75872|Audi R18 E-Tron Quattro
+|75873|Audi R8 LMS Ultra
+|75874|Chevrolet Camaro
+|75875|Ford F-150 Raptor и гоночный автомобиль Ford
+|75876|Пит-лейн для Porsche 919 Hybrid и 917K
+2017
+|75877|Mercedes-AMG GT3
+|75878|Bugatti Chiron
+|75879|Scuderia Ferrari SF16-H
+4605|75880|McLaren 720S
+|75881|2016 Ford GT & 1966 Ford GT40
+|75882|Ferrari FXX K и Центр разработки и проектирования
+|75883|Mercedes AMG Petronas Formula One Team
+|75995|Mercedes AMG Petronas Team Gift 2017
+2018
+|75884|1968 Ford Mustang Fastback
+2826|75885|Ford Fiesta M-Sport WRC
+|75886|Ferrari 488 GT3 "Scuderia Corsa"
+|75887|Porsche 919 Hybrid
+|75888|Porsche 911 RSR и 911 Turbo 3.0
+|75889|Гараж Ferrari
+2019
+|75890|Ferrari F40 Competizione
+|75891|Chevrolet Camaro ZL1
+|75892|McLaren Senna
+|75893|2018 Dodge Challenger SRT Demon и 1970 Dodge Charger R/T
+|75894|1967 Mini Cooper S Rally и 2018 MINI John Cooper Works Buggy
+|75895|1974 Porsche 911 Turbo 3.0
+2020
+|76895|Ferrari F8 Tributo
+|76896|Nissan GT-R NISMO
+|76897|Audi Sport Quattro S1
+5174|76898|Formula E Panasonic Jaguar Racing GEN2 Car & Jaguar I-PACE eTROPHY
+7911|76899|Lamborghini Urus ST-X & Huracán Super Trofeo EVO
+2021
+|76900|Koenigsegg Jesko
+|76901|Toyota GR Supra
+2438|76902|McLaren Elva
+3955|76903|Chevrolet Corvette C8.R Race Car и 1968 Chevrolet Corvette
+|76904|Mopar Dodge//SRT Top Fuel Dragster и 1970 Dodge Challenger T/A
+9430|76905|Ford GT Heritage Edition и Bronco R
+2022
+|76906|1970 Ferrari 512 M
+|76907|Lotus Evija
+|76908|Lamborghini Countach
+3920|76909|Mercedes-AMG F1 W12 E Performance и Mercedes-AMG Project One
+4497|76910|Aston Martin Valkyrie AMR Pro и Aston Martin Vantage GT3
+2737|76911|007 Aston Martin DB5
+4566|76912|Fast & Furious 1970 Dodge Charger R/T
+2023
+|76914|Ferrari 812 Competizione
+|76915|Pagani Utopia
+|76916|Porsche 963
+2169|76917|Двойной форсаж: Nissan Skyline GT-R (R34)
+3891|76918|McLaren Solus GT и McLaren F1 LM
+2024
+|76919|McLaren Formula 1 Race Car
+2307|76920|Ford Mustang Dark Horse
+2432|76921|Audi S1 e-tron quattro
+|76922|BMW M4 GT3 & BMW M Hybrid V8
+2357|76923|Lamborghini Lambo V12 Vision Gran Turismo
+4851|76924|Mercedes-AMG G 63 & Mercedes-AMG SL 63
+4243|76925|Aston Martin Vantage Safety Car & AMR23
+|76934|Ferrari F40
+3200|76935|NASCAR Next Gen Chevrolet Camaro ZL1
+2025
+|77237|Dodge Challenger SRT Hellcat
+4060|77238|Lamborghini Revuelto & Lamborghini Huracan STO
+|77239|Porsche 911 GT3 RS
+2572|77240|Bugatti Centrodieci
+2503|77241|2 Fast and 2 Furious Honda S2000
+2300|77242|Ferrari SF-24
+2300|77243|Oracle Red Bull Racing RB20
+2300|77244|Mercedes-AMG PETRONAS F1 Team W15 E Performance
+2300|77245|Aston Martin Aramco F1 AMR24
+2300|77246|Visa Cash App VCARB 01
+2300|77247|KICK Sauber F1 Team C44
+2300|77248|BWT Alpine F1 Team A524
+2300|77249|Williams Racing FW46
+2300|77250|MoneyGram Haas F1 Team VF-24
+2300|77251|McLaren F1 Team MCL38
+2026
+3180|77252|APXGP Team Race Car
+2631|77255|Lightning McQueen
+3662|77256|Time Machine from Back to the Future
+2592|77258|F1 Academy LEGO Race Car
+2569|77254|Ferrari SF90 XX Stradale
+2569|77253|Bugatti Vision Gran Turismo
+2569|77257|McLaren W1
+2684|77259|Audi Revolut F1 R26
+3288|77262|Ford Mustang Hoonicorn V1 1965
+3080|77263|BMW M3 E30 - 40th Anniversary
+3288|77260|Fаst & Furiоus Tоyota Suрrа МK4
+3288|77261|Ferrari 499P
+5735|77264|Jaguar Project 7 & Land Rover Defender
+2027
+|77267|Ferrari SF-26 F1
+|77268|Oracle Red Bull Racing RB22 F1
+|77269|McLaren Mastercard MCL40 F1
+|77270|Mercedes-AMG PETRONAS W17 F1
+|77271|Aston Martin Aramco AMR26 F1
+|77272|Atlassian Williams FW48 F1
+|77273|Visa Cash App RB VCARB 03 F1
+|77274|BWT Alpine A526 F1
+|77275|TGR Haas VF-26 F1
+|77276|Audi Revolut R26 F1
+|77277|Cadillac MAC-26 F1
+|77280|Lamborghini Fenomeno
